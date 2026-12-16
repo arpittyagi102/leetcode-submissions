@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0053-maximum-subarray) |
@@ -480,6 +481,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0567-permutation-in-string) |
 | [0868-push-dominoes](https://github.com/arpittyagi102/leetcode-submissions/tree/master/0868-push-dominoes) |
