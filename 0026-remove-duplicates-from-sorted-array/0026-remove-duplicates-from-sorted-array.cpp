@@ -1,13 +1,15 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        set<int> myset = {nums.begin(),nums.end()};
-        nums.clear();
+        int slow = 0;
 
-        for(int i : myset){
-            nums.push_back(i);
+        for (int fast = 0; fast < nums.size(); fast++) {
+            if (nums[slow] != nums[fast]) {
+                slow++;
+                nums[slow] = nums[fast];
+            }
         }
 
-        return nums.size();
+        return slow + 1;
     }
 };
