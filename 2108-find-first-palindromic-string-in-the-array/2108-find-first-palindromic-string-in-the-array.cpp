@@ -1,8 +1,18 @@
 class Solution {
-    bool isPalindrome(string s) {
-        string rev = s;
-        reverse(s.begin(), s.end());
-        return s == rev;
+    bool isPalindrome(const string& s) {
+        int left = 0;
+        int right = s.size() - 1;
+
+        while(left < right) {
+            if(s[left] == s[right]) {
+                left++;
+                right--;
+            } else {
+                return false;
+            }
+        }
+
+        return true;
     }
 public:
     string firstPalindrome(vector<string>& words) {
