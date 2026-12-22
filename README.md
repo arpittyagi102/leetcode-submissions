@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1616-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1616-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1620-check-if-array-pairs-are-divisible-by-k](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1620-check-if-array-pairs-are-divisible-by-k) |
 | [1656-count-good-triplets](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1656-count-good-triplets) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
 | [1691-minimum-number-of-days-to-disconnect-island](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1691-minimum-number-of-days-to-disconnect-island) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -361,6 +362,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1297-maximum-number-of-balloons](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1297-maximum-number-of-balloons) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1302-delete-characters-to-make-fancy-string) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1720-crawler-log-folder](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1720-crawler-log-folder) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1786-count-the-number-of-consistent-strings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/arpittyagi102/leetcode-submissions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
